@@ -1,1 +1,16 @@
-Welcome to the romcal wiki!
+- [ ] about `romcal`;
+- [ ] installation guide;
+- [ ] building guide;
+- [ ] usage guide;
+- [ ] localisation guide;
+  - [ ] how to add a new locale (language);
+  - [ ] how to add a new calendar;
+  - [ ] how to translate strings;
+- [ ] how does it work? (or dev docs)
+  - [ ] describe why and what for are the dependencies required;
+  - [ ] what is the process of calendar generation;
+  - [ ] what is the localisation process (what the app does to output the data in a lang);
+- [ ] contribution guide;
+  - [ ] how to test;
+  - [ ] how to report an issue;
+  - [ ] how to create a pull request.
