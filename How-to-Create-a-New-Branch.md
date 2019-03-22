@@ -10,4 +10,6 @@ $ git checkout -b "[new_branch_name]"
 $ git push origin [new_branch_name]
 
 $ git branch --set-upstream-to=origin/[new_branch_name] [new_branch_name]
+
+# After fixing the issue and merging the branch to the other branch, consider deleting [new_branch_name]
 ```
