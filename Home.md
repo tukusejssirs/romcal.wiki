@@ -1,11 +1,15 @@
 - [ ] about `romcal`;
-- [ ] installation guide;
-- [ ] building guide;
-- [ ] usage guide;
-- [ ] localisation guide;
-  - [ ] how to add a new locale (language);
-  - [ ] how to add a new calendar;
-  - [ ] how to translate strings;
+- [ ] tutorials
+  - [ ] git
+  - [ ] npm
+  - [ ] romcal
+    - [ ] installation guide;
+    - [ ] building guide;
+    - [ ] usage guide;
+    - [ ] localisation guide;
+    - [ ] how to add a new locale (language);
+    - [ ] how to add a new calendar;
+    - [ ] how to translate strings;
 - [ ] how does it work? (or dev docs)
   - [ ] describe why and what for are the dependencies required;
   - [ ] what is the process of calendar generation;
